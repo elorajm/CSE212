@@ -1,0 +1,14 @@
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\bin\Debug\net10.0\W10LQueue.exe
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\bin\Debug\net10.0\W10LQueue.deps.json
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\bin\Debug\net10.0\W10LQueue.runtimeconfig.json
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\bin\Debug\net10.0\W10LQueue.dll
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\bin\Debug\net10.0\W10LQueue.pdb
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\W10LQueue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\W10LQueue.AssemblyInfoInputs.cache
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\W10LQueue.AssemblyInfo.cs
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\W10LQueue.csproj.CoreCompileInputs.cache
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\W10LQueue.dll
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\refint\W10LQueue.dll
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\W10LQueue.pdb
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\W10LQueue.genruntimeconfig.cache
+C:\Users\elora\OneDrive\Desktop\CSE212\W10LQueue\obj\Debug\net10.0\ref\W10LQueue.dll
